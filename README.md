@@ -43,3 +43,4 @@ Not tested above 1.9 A (load limit).
 | [`bench_test/PowerBoard_Rev3_BenchTest_Log.xlsx`](bench_test/PowerBoard_Rev3_BenchTest_Log.xlsx) | Test log |
 | [`bench_test/scope_annotated/`](bench_test/scope_annotated) | Scope captures (35) |
 | [`bench_test/results/`](bench_test/results) | Raw data |
+| [`bench_test/tools/`](bench_test/tools) | Bench scripts (Python, written by Claude) |
