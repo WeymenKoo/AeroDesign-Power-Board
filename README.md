@@ -1,6 +1,10 @@
 # AeroDesign Power Board · Rev3
 
-Power board for UBC AeroDesign's 2025 aircraft. 2S–4S LiPo in (7–22 V), protected 5 V / 15 A servo rail, power-good flags, servo current sense. 6 layers, Altium. Flew the 2025 season.
+Power board for UBC AeroDesign's 2025 aircraft. 2S–4S LiPo in (7–22 V), protected 5 V servo rail rated 15 A (design), power-good flags, servo current sense. 6 layers, Altium. Flown at SAE Aero Design 2025.
+
+**Measured / not tested:** measured from 0 to 1.9 A (Nov 2026, limited by the load). Not tested: 2 to 15 A, the 17.81 A current limit, a 15 A thermal soak, a real LiPo plug-in.
+
+**Code:** bench scripts (Python) written by Claude (Anthropic). No firmware in this repo.
 
 ![Bench setup](images/bench_setup.jpg)
 
