@@ -2,6 +2,8 @@
 
 Power board for UBC AeroDesign's 2025 aircraft. 2S–4S LiPo in (7–22 V), protected 5 V servo rail rated 15 A (design), power-good flags, servo current sense. 6 layers, Altium. Flown at SAE Aero Design 2025.
 
+**Status:** flown 2025; bench-measured from 0 to 1.9 A in Nov 2026. Tests above 1.9 A wait for a bigger load. Rev B fixes are listed in [`BENCH.md`](BENCH.md).
+
 **Measured / not tested:** measured from 0 to 1.9 A (Nov 2026, limited by the load). Not tested: 2 to 15 A, the 17.81 A current limit, a 15 A thermal soak, a real LiPo plug-in.
 
 **Code:** bench scripts (Python) written and run by Claude (Anthropic). Hardware, test plan and limits by me. No firmware in this repo.
@@ -40,7 +42,7 @@ Not tested above 1.9 A (load limit).
 
 ## How AI was used
 
-Claude (Anthropic) was the automation layer for the Nov 2026 bench work only: the test plan, instrument scripts, plots and write-up. I designed the board without AI and set the tests and the limits. 50 runs in 3 h 37 min (measured: run-folder timestamps), with hard limits in code and a person at every physical step. What it did, what it got wrong and what caught it: [AI-assisted bench workflow](docs/ai-workflow/README.md).
+I set the requirements, architecture, parts and limits, and signed off every result. Claude (Anthropic) worked on the Nov 2026 bench tests only: it drafted the test plan, wrote and ran the instrument scripts, and made the plots and the write-up, and I reviewed them. The board was designed and flown in 2025, before Claude was involved. 50 runs in 3 h 37 min (measured: run-folder timestamps), with hard limits in code and a person at every physical step. What it did, what it got wrong and what caught it: [AI-assisted bench workflow](docs/ai-workflow/README.md).
 
 ![B3.6 hot-plug at 16.8 V, labelled scope capture](bench_test/scope_annotated/B3.6_hotplug_16.8V.png)
 
