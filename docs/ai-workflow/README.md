@@ -4,8 +4,6 @@ This page records how I used Claude (Anthropic's AI assistant) to bench-characte
 
 **Status of the board:** built, and flown at SAE Aero Design 2025. Bench-measured in Nov 2026 from 0 to 1.9 A, the limit of my DC load. Not tested: 2 to 15 A (the design rating), the 17.81 A current limit, a 15 A thermal soak, a real LiPo plug-in.
 
-Other boards: [Flight Controller SoM: AI-assisted design workflow](https://github.com/WeymenKoo/AeroDesign-Flight-Controller-SoM/tree/main/docs/ai-workflow).
-
 ## Summary
 
 | | |
