@@ -38,6 +38,12 @@ Not tested above 1.9 A (load limit).
 | F3 | Current sense 0.25 V/A, not 0.1 V/A; FC ADC clips at ≈ 3.2 A |
 | F4 | 23.5 mΩ servo path: ≈ 0.35 V droop at 15 A |
 
+## How AI was used
+
+Claude (Anthropic) was the automation layer for the Nov 2026 bench work only: the test plan, instrument scripts, plots and write-up. I designed the board without AI and set the tests and the limits. 50 runs in 3 h 37 min (measured: run-folder timestamps), with hard limits in code and a person at every physical step. What it did, what it got wrong and what caught it: [AI-assisted bench workflow](docs/ai-workflow/README.md).
+
+![B3.6 hot-plug at 16.8 V, labelled scope capture](bench_test/scope_annotated/B3.6_hotplug_16.8V.png)
+
 ## Files
 
 | File | What |
