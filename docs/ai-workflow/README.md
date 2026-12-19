@@ -15,6 +15,14 @@ This page records how I used Claude (Anthropic's AI assistant) to bench-characte
 | What it could not do | See or touch the board, place a probe, power the board by hand, read a meter, or test above 1.9 A. Every physical step waited for me to press READY |
 | Bench time | **3 h 37 min, 50 runs**: 23:02 on 21 Nov to 02:39 on 22 Nov 2026 (measured: run-folder timestamps in [`bench_test/results/`](../../bench_test/results)) |
 | Plan to labelled report | About 3 days: test plan 20 Nov, bench night 21 to 22 Nov, report committed 22 Nov, labelled captures committed later on 22 Nov (measured: workbook and commit timestamps) |
+| Same work by hand | est. 1–2 weeks (my estimate, not measured) |
+
+## Decisions I made
+
+- Hard limits in the bench code, not in a checklist: supply ≤ 22 V (25.7 V only for the over-voltage test) and ≤ 2 A. Any CC-mode, over-current or stale reading aborts: e-load off, then supply off.
+- Apply power by touching the + lead on, as a battery plug-in does, so start-up and hot-plug show the real overshoot. This found F1: 30.5 V on 30 V-rated parts.
+- Stop at 1.9 A, the limit of my own load, and label everything above it "not tested" instead of extrapolating to the 15 A design rating.
+- Use my own DC load as the load, driven through its GUI's command port, so one test bench serves both boards.
 
 ## The loop
 
