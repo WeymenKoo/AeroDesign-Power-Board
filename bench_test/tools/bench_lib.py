@@ -12,13 +12,18 @@ from __future__ import annotations
 import atexit
 import csv
 import json
+import os
 import socket
 import sys
 import threading
 import time
 from pathlib import Path
 
-DCLOAD = Path(r"G:/Other computers/MBA 1/Documents/Project/01 Hardware/DC Load Box/bench_test")
+# Instrument drivers come from the DC-Electronic-Load repo's bench_test folder.
+# Set DCLOAD_BENCH to its path, or clone that repo next to this one.
+DCLOAD = Path(os.environ.get(
+    "DCLOAD_BENCH",
+    Path(__file__).resolve().parents[3] / "DC-Electronic-Load" / "bench_test"))
 sys.path.insert(0, str(DCLOAD))
 from bench.config import find_serial, find_scope, PSU_VIDPID          # noqa: E402
 from bench.instruments.ka3005p import KA3005P                         # noqa: E402
