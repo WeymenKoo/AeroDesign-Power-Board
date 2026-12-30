@@ -8,7 +8,25 @@ Power board for UBC AeroDesign's 2025 aircraft. 2S–4S LiPo in (7–22 V), prot
 
 **Code:** bench scripts (Python) written and run by Claude (Anthropic). Hardware, test plan and limits by me. No firmware in this repo.
 
-![Bench setup](images/bench_setup.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="images/gallery/board.jpg" alt="The assembled power board next to a roll of solder"><br><sub>Assembled, March 2025</sub></td>
+    <td width="33%" align="center"><img src="images/gallery/stack-render.jpg" alt="Render of the power board with the flight controller plugged in"><br><sub>With Flight Controller v2 (not my design)</sub></td>
+    <td width="33%" align="center"><img src="images/gallery/layers.jpg" alt="Exploded view of the six copper layers"><br><sub>Six copper layers</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="images/gallery/installed.jpg" alt="The board stack installed in the aircraft fuselage"><br><sub>In the fuselage, May 2025</sub></td>
+    <td width="33%" align="center"><img src="images/gallery/flight.jpg" alt="The aircraft in flight beside a flag"><br><sub>SAE Aero Design 2025</sub></td>
+    <td width="33%" align="center"><img src="images/gallery/bench.jpg" alt="The board on the bench with a scope, a supply and the DC load"><br><sub>Bench, November 2026</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="images/gallery/chalkboard.jpg" alt="The avionics system drawn on a chalkboard"><br><sub>First plan, October 2024</sub></td>
+    <td width="33%" align="center"><img src="images/gallery/rework.jpg" alt="The reworked flight controller seated on the power board"><br><sub>Rework: the header rows did not match</sub></td>
+    <td width="33%" align="center"><img src="images/gallery/layout.jpg" alt="Layout with ten numbered call-outs"><br><sub>Layout, called out</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Render made in Blender from the Altium STEP models and Gerbers. Not AI-generated.</sub></p>
 
 ## Measured (Nov 2026, 0–1.9 A load)
 
